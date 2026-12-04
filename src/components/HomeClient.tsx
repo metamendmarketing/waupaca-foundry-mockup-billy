@@ -194,8 +194,8 @@ export function HomeClient() {
               <div className="lg:col-span-7 rounded-lg border-2 border-[#111315] bg-[#FFFFFF] overflow-hidden flex flex-col">
                 <div className="aspect-[16/10] lg:aspect-auto lg:h-[430px] w-full overflow-hidden bg-[#1A1D21]">
                   <img
-                    src="/images/automated-pour.jpg"
-                    alt="Automated precision molten iron pouring line inside a modern Waupaca Foundry facility"
+                    src="/images/automated-pour-doc.jpg"
+                    alt="Automated molten iron pouring station with foundry operator in full PPE monitoring green-sand flask molds"
                     className="w-full h-full object-cover"
                   />
                 </div>
